@@ -66,3 +66,56 @@
 .process-list span{color:var(--muted);font-size:16px}
 .contact-list strong,.split p strong{color:var(--fg)}
 @media(max-width:700px){.hero-price-detail{display:block;margin-top:8px;font-size:15px}.process-list strong{font-size:17px}}
+
+/* Pricing, service conditions and client brief */
+.hero-calc{display:inline-block;margin-top:22px}
+.pricing-grid article{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;background:var(--panel)}
+.pricing-grid .pricing-number{margin-top:auto;padding-top:24px;color:var(--accent);font-weight:750;font-size:clamp(23px,3vw,34px);line-height:1.15;letter-spacing:-.04em}
+.calculator-section{scroll-margin-top:24px}
+.calculator-section>.service-note{margin-top:0;margin-bottom:26px}
+.calculator-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.calculator-form,.estimate-panel{padding:clamp(18px,3vw,32px);border:1px solid var(--line);background:var(--panel);min-width:0}
+.calculator-form fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}
+.calculator-form legend{font-size:18px;font-weight:700;margin-bottom:12px;padding:0}
+.choice{display:flex;align-items:flex-start;gap:12px;border:1px solid var(--line);padding:16px;margin:8px 0;cursor:pointer;line-height:1.4;transition:border-color .2s,background .2s}
+.choice:has(input:checked){border-color:var(--accent);background:#252820}
+.choice input,.check input{accent-color:var(--accent);margin-top:4px;flex-shrink:0;width:17px;height:17px}
+.choice strong{font-size:16px;display:block}
+.choice small{font-size:14px;color:var(--muted);display:block;margin-top:4px}
+.check{display:flex;align-items:flex-start;gap:10px;font-size:16px;margin:14px 0;line-height:1.4;cursor:pointer}
+.field-label{display:block;font-size:16px;font-weight:700;margin:0 0 10px}
+.field-label span{color:var(--muted);font-size:14px;font-weight:400}
+.calculator-grid textarea{display:block;width:100%;padding:14px;background:var(--bg);color:var(--fg);font:inherit;font-size:16px;line-height:1.55;border:1px solid var(--line);resize:vertical;border-radius:0}
+.calculator-grid textarea::placeholder{color:var(--muted)}
+.calculator-grid :is(input,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.estimate-panel{position:sticky;top:24px}
+.estimate-label{font-size:15px;color:var(--muted)}
+.estimate-total{display:block;margin:10px 0 12px;color:var(--accent);font-size:clamp(28px,4vw,47px);font-weight:750;line-height:1.1;letter-spacing:-.055em;overflow-wrap:anywhere}
+.estimate-advance{font-weight:700;font-size:17px;line-height:1.5}
+.estimate-note{font-size:15px;color:var(--muted);line-height:1.6;border-bottom:1px solid var(--line);padding:14px 0 24px;margin-bottom:24px}
+.estimate-actions{margin-top:15px}
+.estimate-actions .button{flex:1;cursor:pointer;font-family:inherit;text-align:center;padding:12px 15px;line-height:1.35}
+.copy-status{color:var(--muted);font-size:14px;line-height:1.5;margin-top:12px;min-height:42px}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line);padding:0}
+.faq-list summary{cursor:pointer;position:relative;display:block;list-style:none;padding:22px 40px 22px 0;font-size:18px;line-height:1.4;font-weight:650}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";position:absolute;right:4px;top:20px;color:var(--accent);font-size:23px}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.faq-list details p{font-size:17px;color:var(--muted);line-height:1.6;max-width:740px;padding:0 24px 24px 0}
+@media(max-width:900px){.calculator-grid{grid-template-columns:1fr}.estimate-panel{position:static}}
+@media(max-width:700px){.calculator-grid{gap:16px}.choice{padding:12px}.estimate-actions .button{flex-basis:100%}.faq-list summary{font-size:17px}.pricing-grid .pricing-number{font-size:28px}}
+@media(max-width:700px){.hero h1,.page-intro h1{overflow-wrap:break-word}.hero h1{font-size:clamp(42px,10.5vw,72px)}}
+
+/* Real project screenshots and direct contact links */
+.site-card .visual{aspect-ratio:1348/926}
+.live-preview{background:#efefeb;display:block}
+.live-preview img{display:block;width:100%;height:auto;object-fit:contain;object-position:top center}
+.case-visual .live-preview{aspect-ratio:1348/926;max-height:none;background:#efefeb}
+.live-preview .visual-label{background:#141414e8;font-size:12px}
+.contact-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.social-mark.max{background:#c9c7e9;color:#292842;border-color:#a6a2cc;font-size:16px;letter-spacing:-.03em}
+.contact-info{min-width:0;overflow-wrap:anywhere}
+@media(max-width:1000px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
