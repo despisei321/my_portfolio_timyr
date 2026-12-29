@@ -10,3 +10,11 @@ document.addEventListener('click', event => {
   setTimeout(() => location.assign(url.href), 160);
 });
 window.addEventListener('pageshow', () => document.body.classList.remove('leaving'));
+try{
+ const tag=new URLSearchParams(location.search).get('utm_source');
+ if(tag&&/^[a-zA-Z0-9_-]{1,40}$/.test(tag))sessionStorage.setItem('timur_src',tag);
+}catch{}
+
+if(location.origin==='https://despisei321.github.io'&&location.pathname.startsWith('/my_portfolio_timyr/')){
+ fetch('https://timur-portfolio.duckdns.org/bridge/view',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:location.pathname.endsWith('/pricing.html')?'pricing':'page'}),keepalive:true}).catch(()=>{});
+}
